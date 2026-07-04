@@ -6,8 +6,8 @@
 
 ## 👨‍💻 Men haqimda
 
-- 🎂 Yoshim: **(Yoshingizni shu yerga yozing)**
-- 📍 Yashash joyim: **O'zbekiston**
+- 🎂 Yoshim: 2010 09 16 **(Yoshingizni shu yerga yozing)**
+- 📍 Yashash joyim: **O'zbekiston** Farg'ona shahar dokanal masif
 - 💻 Dasturlash va elektronika bilan shug'ullanaman.
 - 🤖 Robototexnika loyihalarini yaratishni yaxshi ko'raman.
 - 📱 AI yordamida telefonlar haqida videolar tayyorlayman.
